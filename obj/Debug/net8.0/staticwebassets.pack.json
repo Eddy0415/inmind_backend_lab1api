@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\User\\Desktop\\4th_year_second_semester\\inmind\\inmind_backend_lab1\\lab1api\\wwwroot\\student_1_WIN_20251003_17_39_14_Pro.jpg",
+      "PackagePath": "staticwebassets\\student_1_WIN_20251003_17_39_14_Pro.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.lab1api.props",
+      "PackagePath": "build\\lab1api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.lab1api.props",
+      "PackagePath": "buildMultiTargeting\\lab1api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.lab1api.props",
+      "PackagePath": "buildTransitive\\lab1api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.lab1api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

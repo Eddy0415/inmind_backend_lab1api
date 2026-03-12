@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "CSllgwjYeLlok69z7b33YwRzurAlPfhO22lSMQhGNcg=",
+  "Hash": "H0fMvmvvmaak210BJDiIWSP7g71BswLZ8NZ52wGEEnc=",
   "Source": "lab1api",
   "BasePath": "_content/lab1api",
   "Mode": "Default",
@@ -15,25 +15,5 @@
       "Pattern": "**"
     }
   ],
-  "Assets": [
-    {
-      "Identity": "C:\\Users\\User\\Desktop\\4th_year_second_semester\\inmind\\inmind_backend_lab1\\lab1api\\wwwroot\\student_1_WIN_20251003_17_39_14_Pro.jpg",
-      "SourceId": "lab1api",
-      "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\User\\Desktop\\4th_year_second_semester\\inmind\\inmind_backend_lab1\\lab1api\\wwwroot\\",
-      "BasePath": "_content/lab1api",
-      "RelativePath": "student_1_WIN_20251003_17_39_14_Pro.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\student_1_WIN_20251003_17_39_14_Pro.jpg"
-    }
-  ]
+  "Assets": []
 }

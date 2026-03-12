@@ -32,3 +32,4 @@ C:\Users\User\Desktop\4th_year_second_semester\inmind\inmind_backend_lab1\lab1ap
 C:\Users\User\Desktop\4th_year_second_semester\inmind\inmind_backend_lab1\lab1api\obj\Debug\net8.0\lab1api.genruntimeconfig.cache
 C:\Users\User\Desktop\4th_year_second_semester\inmind\inmind_backend_lab1\lab1api\obj\Debug\net8.0\ref\lab1api.dll
 C:\Users\User\Desktop\4th_year_second_semester\inmind\inmind_backend_lab1\lab1api\bin\Debug\net8.0\lab1api.staticwebassets.runtime.json
+C:\Users\User\Desktop\4th_year_second_semester\inmind\inmind_backend_lab1\lab1api\obj\Debug\net8.0\lab1api.sourcelink.json

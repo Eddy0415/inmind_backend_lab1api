@@ -48,11 +48,10 @@ namespace lab1api.Controllers
         [HttpGet("date")]
         public IActionResult GetLocalizedDate([FromHeader(Name = "Accept-Language")] string language)
         {
+            if (string.IsNullOrWhiteSpace(language))
+                return BadRequest("Accept-Language header is required");
             try
             {
-                if (string.IsNullOrWhiteSpace(language))
-                    return BadRequest("Accept-Language header is required");
-
                 var culture = new System.Globalization.CultureInfo(language);
                 var date = DateTime.Now.ToString("D", culture);
                 return Ok($"Current date in '{language}': {date}");
@@ -83,19 +82,20 @@ namespace lab1api.Controllers
             student.Name = dto.Name;
             return Ok(student);
         }
+
         [HttpPost("{id}/upload-image")]
         public async Task<IActionResult> UploadImage([FromRoute] int id, IFormFile image)
         {
             if (id <= 0)
                 return BadRequest("ID must be greater than 0");
 
+            if (image == null || image.Length == 0)
+                return BadRequest("Please provide a valid image");
+
             var student = students.FirstOrDefault(s => s.Id == id);
 
             if (student == null)
                 return NotFound($"Student with ID {id} was not found");
-
-            if (image == null || image.Length == 0)
-                return BadRequest("Please provide a valid image");
 
             var fileName = $"student_{id}_{image.FileName}";
             var path = Path.Combine("wwwroot", fileName);
@@ -105,7 +105,9 @@ namespace lab1api.Controllers
                 await image.CopyToAsync(stream);
             }
 
-            return Ok($"Image uploaded successfully: {fileName}");
+            student.ImageUrl = $"http://localhost:5238/{fileName}";
+
+            return Ok(student);
         }
         [HttpDelete("{id}")]
         public IActionResult DeleteStudent([FromRoute] int id)
